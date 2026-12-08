@@ -146,7 +146,7 @@
         "name": "podman-tui",
         "description": "Podman-native terminal management UI written in Rust",
         "language": "Rust",
-        "stars": 1,
+        "stars": 2,
         "pushed_at": "2026-08-01T04:44:01Z"
       }
     ]
@@ -178,5 +178,5 @@
       "published": "2026-09-22T14:34:49+00:00"
     }
   ],
-  "updated_at": "2026-12-03 06:48 CST (UTC+8)"
+  "updated_at": "2026-12-08 19:54 CST (UTC+8)"
 }
