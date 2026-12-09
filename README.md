@@ -65,15 +65,15 @@
 
 <sub>来自 Hanserwei 的博客 · RSS</sub>
 
-<p><sub>2026-10-17</sub><br /><a href="https://likeyy.love/archives/halo-cli-1-0-terminal-management">Halo CLI 1.0：用单文件命令行和细粒度密钥把 Halo 站点管理放进终端 ↗</a></p>
+<p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-media-r2-order-06">生产最后一公里：三层媒体存储隔离、Cloudflare R2 条件写入与跨 11 类资源的原子批量排序 ↗</a></p>
 
-<p><sub>2026-09-27</sub><br /><a href="https://likeyy.love/archives/internet-censorship-circumvention">翻墙技术详解：从代理与 VPN 到现代抗封锁网络 ↗</a></p>
+<p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-auth-evidence-03">告别 JWT 与 HttpSession：不透明 Cookie 会话、SPA CSRF 轮换与私有审核凭证物理隔离 ↗</a></p>
 
-<p><sub>2026-09-22</sub><br /><a href="https://likeyy.love/archives/han-menu-01-ddd-modulith">从零重构外卖系统（一）：先理解业务，再用 Spring Modulith 搭建 DDD 骨架 ↗</a></p>
+<p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-cqrs-catalog-02">写用聚合、读用 SQL：Spring Data JDBC + CQRS-lite 打造多城市高可读 C 端浏览引擎 ↗</a></p>
 
-<p><sub>2026-09-22</sub><br /><a href="https://likeyy.love/archives/han-menu-02-employee-identity">从零重构外卖系统（二）：把员工账号规则落地为领域模型、JPA 和 REST API ↗</a></p>
+<p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-admin-audit-05">B 端运营的“防手抖”工程：物理防串城、乐观锁并发恢复与数据库级不可变审计 ↗</a></p>
 
-<p><sub>2026-09-22</sub><br /><a href="https://likeyy.love/archives/han-menu-03-catalog-consistency">从零重构外卖系统（三）：商品、套餐与营业状态，怎样从 CRUD 走向业务建模 ↗</a></p>
+<p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-incentive-auction-04">双账本零篡改与防狙击竞拍：Modulith 发件箱异步发奖、UTC 日榜结算与 60 秒延时窗 ↗</a></p>
 
 [阅读全部文章 →](https://likeyy.love)
 
@@ -115,6 +115,6 @@
 <sub>慢慢探索，认真记录。</sub>
 
 <p>
-  <sub>项目与文章内容更新于 2026-12-08 19:54 CST (UTC+8) · <a href="https://github.com/Hanserwei/Hanserwei/actions/workflows/update-profile.yml">每日自动同步</a><br />
+  <sub>项目与文章内容更新于 2026-12-09 20:54 CST (UTC+8) · <a href="https://github.com/Hanserwei/Hanserwei/actions/workflows/update-profile.yml">每日自动同步</a><br />
   图标来自 <a href="https://dashboardicons.com/">Dashboard Icons</a> · <a href="assets/icons/NOTICE.md">图标授权</a> · <a href="docs/PROFILE.md">关于这个主页</a></sub>
 </p>

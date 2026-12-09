@@ -153,30 +153,30 @@
   },
   "posts": [
     {
-      "title": "Halo CLI 1.0：用单文件命令行和细粒度密钥把 Halo 站点管理放进终端",
-      "url": "https://likeyy.love/archives/halo-cli-1-0-terminal-management",
-      "published": "2026-10-17T15:31:14+00:00"
+      "title": "生产最后一公里：三层媒体存储隔离、Cloudflare R2 条件写入与跨 11 类资源的原子批量排序",
+      "url": "https://likeyy.love/archives/spring-boot-4-modulith-media-r2-order-06",
+      "published": "2026-12-08T14:50:40+00:00"
     },
     {
-      "title": "翻墙技术详解：从代理与 VPN 到现代抗封锁网络",
-      "url": "https://likeyy.love/archives/internet-censorship-circumvention",
-      "published": "2026-09-27T12:36:49+00:00"
+      "title": "告别 JWT 与 HttpSession：不透明 Cookie 会话、SPA CSRF 轮换与私有审核凭证物理隔离",
+      "url": "https://likeyy.love/archives/spring-boot-4-modulith-auth-evidence-03",
+      "published": "2026-12-08T14:50:22+00:00"
     },
     {
-      "title": "从零重构外卖系统（一）：先理解业务，再用 Spring Modulith 搭建 DDD 骨架",
-      "url": "https://likeyy.love/archives/han-menu-01-ddd-modulith",
-      "published": "2026-09-22T14:34:50+00:00"
+      "title": "写用聚合、读用 SQL：Spring Data JDBC + CQRS-lite 打造多城市高可读 C 端浏览引擎",
+      "url": "https://likeyy.love/archives/spring-boot-4-modulith-cqrs-catalog-02",
+      "published": "2026-12-08T14:48:37+00:00"
     },
     {
-      "title": "从零重构外卖系统（二）：把员工账号规则落地为领域模型、JPA 和 REST API",
-      "url": "https://likeyy.love/archives/han-menu-02-employee-identity",
-      "published": "2026-09-22T14:34:50+00:00"
+      "title": "B 端运营的“防手抖”工程：物理防串城、乐观锁并发恢复与数据库级不可变审计",
+      "url": "https://likeyy.love/archives/spring-boot-4-modulith-admin-audit-05",
+      "published": "2026-12-08T14:48:34+00:00"
     },
     {
-      "title": "从零重构外卖系统（三）：商品、套餐与营业状态，怎样从 CRUD 走向业务建模",
-      "url": "https://likeyy.love/archives/han-menu-03-catalog-consistency",
-      "published": "2026-09-22T14:34:49+00:00"
+      "title": "双账本零篡改与防狙击竞拍：Modulith 发件箱异步发奖、UTC 日榜结算与 60 秒延时窗",
+      "url": "https://likeyy.love/archives/spring-boot-4-modulith-incentive-auction-04",
+      "published": "2026-12-08T14:48:33+00:00"
     }
   ],
-  "updated_at": "2026-12-08 19:54 CST (UTC+8)"
+  "updated_at": "2026-12-09 20:54 CST (UTC+8)"
 }
