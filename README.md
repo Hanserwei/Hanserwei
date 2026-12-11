@@ -65,6 +65,8 @@
 
 <sub>来自 Hanserwei 的博客 · RSS</sub>
 
+<p><sub>2026-12-11</sub><br /><a href="https://likeyy.love/archives/apache-fesod-million-scale-benchmark">512 MiB 堆扛住 200 万行 Excel 导出与百万行入库：Apache Fesod + JDK 25 四大 GC 生产级压测复盘 ↗</a></p>
+
 <p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-media-r2-order-06">生产最后一公里：三层媒体存储隔离、Cloudflare R2 条件写入与跨 11 类资源的原子批量排序 ↗</a></p>
 
 <p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-auth-evidence-03">告别 JWT 与 HttpSession：不透明 Cookie 会话、SPA CSRF 轮换与私有审核凭证物理隔离 ↗</a></p>
@@ -72,8 +74,6 @@
 <p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-cqrs-catalog-02">写用聚合、读用 SQL：Spring Data JDBC + CQRS-lite 打造多城市高可读 C 端浏览引擎 ↗</a></p>
 
 <p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-admin-audit-05">B 端运营的“防手抖”工程：物理防串城、乐观锁并发恢复与数据库级不可变审计 ↗</a></p>
-
-<p><sub>2026-12-08</sub><br /><a href="https://likeyy.love/archives/spring-boot-4-modulith-incentive-auction-04">双账本零篡改与防狙击竞拍：Modulith 发件箱异步发奖、UTC 日榜结算与 60 秒延时窗 ↗</a></p>
 
 [阅读全部文章 →](https://likeyy.love)
 
@@ -115,6 +115,6 @@
 <sub>慢慢探索，认真记录。</sub>
 
 <p>
-  <sub>项目与文章内容更新于 2026-12-09 20:54 CST (UTC+8) · <a href="https://github.com/Hanserwei/Hanserwei/actions/workflows/update-profile.yml">每日自动同步</a><br />
+  <sub>项目与文章内容更新于 2026-12-12 00:31 CST (UTC+8) · <a href="https://github.com/Hanserwei/Hanserwei/actions/workflows/update-profile.yml">每日自动同步</a><br />
   图标来自 <a href="https://dashboardicons.com/">Dashboard Icons</a> · <a href="assets/icons/NOTICE.md">图标授权</a> · <a href="docs/PROFILE.md">关于这个主页</a></sub>
 </p>

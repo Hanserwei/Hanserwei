@@ -153,6 +153,11 @@
   },
   "posts": [
     {
+      "title": "512 MiB 堆扛住 200 万行 Excel 导出与百万行入库：Apache Fesod + JDK 25 四大 GC 生产级压测复盘",
+      "url": "https://likeyy.love/archives/apache-fesod-million-scale-benchmark",
+      "published": "2026-12-11T11:40:44+00:00"
+    },
+    {
       "title": "生产最后一公里：三层媒体存储隔离、Cloudflare R2 条件写入与跨 11 类资源的原子批量排序",
       "url": "https://likeyy.love/archives/spring-boot-4-modulith-media-r2-order-06",
       "published": "2026-12-08T14:50:40+00:00"
@@ -171,12 +176,7 @@
       "title": "B 端运营的“防手抖”工程：物理防串城、乐观锁并发恢复与数据库级不可变审计",
       "url": "https://likeyy.love/archives/spring-boot-4-modulith-admin-audit-05",
       "published": "2026-12-08T14:48:34+00:00"
-    },
-    {
-      "title": "双账本零篡改与防狙击竞拍：Modulith 发件箱异步发奖、UTC 日榜结算与 60 秒延时窗",
-      "url": "https://likeyy.love/archives/spring-boot-4-modulith-incentive-auction-04",
-      "published": "2026-12-08T14:48:33+00:00"
     }
   ],
-  "updated_at": "2026-12-09 20:54 CST (UTC+8)"
+  "updated_at": "2026-12-12 00:31 CST (UTC+8)"
 }
