@@ -13,7 +13,7 @@
         "name": "hanserwei-springboot-ddd",
         "description": "Spring Boot 4.1 and JDK 25 DDD scaffold",
         "language": "Java",
-        "stars": 2,
+        "stars": 3,
         "pushed_at": "2026-11-29T05:30:56Z"
       },
       {
@@ -178,5 +178,5 @@
       "published": "2026-12-08T14:48:34+00:00"
     }
   ],
-  "updated_at": "2026-12-12 00:31 CST (UTC+8)"
+  "updated_at": "2026-12-13 22:31 CST (UTC+8)"
 }
