@@ -1,7 +1,14 @@
 {
   "github": {
-    "public_repos": 32,
+    "public_repos": 33,
     "repos": [
+      {
+        "name": "SWJTUThesis",
+        "description": "持续构建与探索中。",
+        "language": "TeX",
+        "stars": 0,
+        "pushed_at": "2026-12-15T13:16:12Z"
+      },
       {
         "name": "hanlo-theme",
         "description": "Hanlo：由 Hanserwei 独立维护的 Halo 2.x 响应式博客主题，支持亮暗模式、丰富内容渲染与模块化前端。",
@@ -178,5 +185,5 @@
       "published": "2026-12-08T14:48:34+00:00"
     }
   ],
-  "updated_at": "2026-12-13 22:31 CST (UTC+8)"
+  "updated_at": "2026-12-16 04:24 CST (UTC+8)"
 }
