@@ -3,6 +3,13 @@
     "public_repos": 36,
     "repos": [
       {
+        "name": "krill-monitor",
+        "description": "Kotlin Multiplatform 账户监控与 Android API Key 管理工具，支持渠道状态与认证加密存储。MIT License.",
+        "language": "Kotlin",
+        "stars": 1,
+        "pushed_at": "2026-12-27T12:37:44Z"
+      },
+      {
         "name": "SWJTUThesis",
         "description": "持续构建与探索中。",
         "language": "TeX",
@@ -36,13 +43,6 @@
         "language": "Java",
         "stars": 3,
         "pushed_at": "2026-11-29T05:30:56Z"
-      },
-      {
-        "name": "krill-monitor",
-        "description": "Kotlin Multiplatform 账户监控与 Android API Key 管理工具，支持渠道状态与认证加密存储。MIT License.",
-        "language": "Kotlin",
-        "stars": 1,
-        "pushed_at": "2026-11-11T05:54:31Z"
       },
       {
         "name": "telegram_bot",
@@ -199,5 +199,5 @@
       "published": "2026-12-08T14:48:34+00:00"
     }
   ],
-  "updated_at": "2026-12-24 15:29 CST (UTC+8)"
+  "updated_at": "2026-12-28 16:18 CST (UTC+8)"
 }
