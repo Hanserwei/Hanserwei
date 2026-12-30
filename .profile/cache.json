@@ -1,7 +1,14 @@
 {
   "github": {
-    "public_repos": 36,
+    "public_repos": 37,
     "repos": [
+      {
+        "name": "hancli",
+        "description": "面向 Halo 的独立命令行工具与本地 MCP 服务，支持原生 PAT、资源发现和可选的受限密钥与配置版本控制。",
+        "language": "TypeScript",
+        "stars": 0,
+        "pushed_at": "2026-12-30T07:03:50Z"
+      },
       {
         "name": "krill-monitor",
         "description": "Kotlin Multiplatform 账户监控与 Android API Key 管理工具，支持渠道状态与认证加密存储。MIT License.",
@@ -199,5 +206,5 @@
       "published": "2026-12-08T14:48:34+00:00"
     }
   ],
-  "updated_at": "2026-12-29 16:26 CST (UTC+8)"
+  "updated_at": "2026-12-30 16:00 CST (UTC+8)"
 }
